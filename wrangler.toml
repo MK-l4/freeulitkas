@@ -1,0 +1,10 @@
+name = "freeulitkas"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[observability]
+enabled = true
+
+[[kv_namespaces]]
+binding = "FREEULITKA_KV"
+id = "9b0dc5826cd446b78cf26e581165b838"
